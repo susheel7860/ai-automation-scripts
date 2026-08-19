@@ -1,0 +1,18 @@
+ACME OFFICE SUPPLIES LLC
+123 Demo Street, Springfield
+
+INVOICE #INV-2026-0142
+Date: July 14, 2026
+
+Bill to: Sample Restaurant Group
+
+Qty  Item                     Price
+10   Paper reams              $45.00
+2    Toner cartridge          $178.50
+1    Desk lamp                $32.99
+
+Subtotal: $256.49
+Tax (8%): $20.52
+TOTAL DUE: $277.01 USD
+
+Payment due within 30 days.

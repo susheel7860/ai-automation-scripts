@@ -1,0 +1,12 @@
+SPRINGFIELD UTILITIES CO (SAMPLE)
+Account: 4471-002
+Statement/Invoice: SU-JUL-9917
+Billing period: 01 Jul 2026 - 31 Jul 2026
+Issued: 2026-08-01
+
+Electricity usage: 1,240 kWh     $186.00
+Water usage: 14 m3               $42.80
+Service charge                   $15.00
+
+Total amount due: $243.80 (USD)
+Due date: 2026-08-21

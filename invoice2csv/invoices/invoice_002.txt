@@ -1,0 +1,13 @@
+frescofoods wholesale (demo)
+--------------------------------
+inv no: FF-88231   dt: 02/08/2026
+
+deliver to: sample restaurant group
+
+tomatoes 20kg ......... 38.00
+mozzarella 5kg ........ 62.50
+olive oil 10L ......... 95.00
+delivery fee .......... 12.00
+
+amount payable: EUR 207.50
+pay by bank transfer ref FF-88231

@@ -1,0 +1,17 @@
+date,product,qty,unit_price,channel
+2026-07-27,Margherita pizza,18,14,dine-in
+2026-07-27,Carbonara,11,16,dine-in
+2026-07-27,Lasagna,7,18,delivery
+2026-07-28,Margherita pizza,14,14,delivery
+2026-07-28,Grilled salmon,5,24,dine-in
+2026-07-29,Diavola pizza,16,17,dine-in
+2026-07-29,Carbonara,9,16,delivery
+2026-07-30,Margherita pizza,21,14,dine-in
+2026-07-30,Lasagna,12,18,dine-in
+2026-07-31,Diavola pizza,19,17,delivery
+2026-07-31,Grilled salmon,8,24,dine-in
+2026-08-01,Margherita pizza,26,14,dine-in
+2026-08-01,Carbonara,15,16,dine-in
+2026-08-01,Lasagna,10,18,delivery
+2026-08-02,Margherita pizza,24,14,delivery
+2026-08-02,Diavola pizza,13,17,dine-in
